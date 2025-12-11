@@ -1,65 +1,48 @@
-# React FastAPI Frontend
+# Nirman - AI 3D Model Generator
 
-This project is a React application that interfaces with a FastAPI backend. It is designed to provide an attractive user interface and user experience, particularly focusing on the `/process` route where users can submit data for processing and view results.
+Nirman is a cutting-edge web application that empowers creators to transform text descriptions and 2D images into stunning 3D models using artificial intelligence. Built with a modern React frontend and designed to connect with a powerful FastAPI backend, Nirman simplifies the complex process of 3D modeling into a few clicks.
 
-## Project Structure
+## 🌟 About the Project
 
-```
-react-fastapi-frontend
-├── public
-│   ├── index.html         # Main HTML file for the React app
-│   └── manifest.json      # Metadata for Progressive Web App support
-├── src
-│   ├── components         # Reusable components
-│   │   ├── ProcessForm.js # Form for user input
-│   │   ├── ProcessResults.js # Displays processing results
-│   │   └── Layout.js      # Consistent layout structure
-│   ├── pages              # Page components
-│   │   ├── Home.js        # Landing page
-│   │   └── Process.js     # Page for processing data
-│   ├── services           # API service functions
-│   │   └── api.js         # Functions for API calls to FastAPI
-│   ├── styles             # CSS styles
-│   │   ├── index.css      # Global styles
-│   │   └── components.css  # Component-specific styles
-│   ├── utils              # Utility functions
-│   │   └── helpers.js     # Common tasks helpers
-│   ├── App.js             # Main application component
-│   └── index.js           # Entry point of the React application
-├── package.json           # npm configuration file
-└── README.md              # Project documentation
-```
+The goal of Nirman is to democratize 3D content creation. Whether you are a game developer, architect, or hobbyist, Nirman allows you to prototype and visualize ideas instantly. By leveraging neural networks, the application takes simple inputs—like a text prompt or a reference image—and generates a downloadable 3D mesh file.
 
-## Setup Instructions
+## 🚀 Features
 
-1. **Clone the repository:**
-   ```
-   git clone <repository-url>
-   cd react-fastapi-frontend
-   ```
+* **Multimodal Input**: Generate 3D models from both text descriptions and uploaded images.
+* **AI-Powered Generation**: Utilizes advanced neural networks for high-quality, rapid model creation.
+* **Modern UI/UX**: A sleek, responsive interface built with **Framer Motion** for smooth animations and transitions.
+* **Real-time Processing**: Visual feedback and loading states while the AI processes your request.
+* **Market Research Integration**: specialized parameters to tailor generation based on market research data.
 
-2. **Install dependencies:**
-   ```
-   npm install
-   ```
+## 🛠️ Tech Stack
 
-3. **Run the application:**
-   ```
-   npm start
-   ```
+**Frontend**
+* **React 18**: Core framework for building the user interface.
+* **Framer Motion**: For complex animations and gesture interactions.
+* **Lucide React**: For consistent and beautiful iconography.
+* **Axios**: For handling HTTP requests to the backend.
+* **CSS Modules**: Custom styling found in `src/styles`.
 
-4. **Access the application:**
-   Open your browser and navigate to `http://localhost:3000`.
+**Backend (Integration)**
+* The frontend is configured to connect to a **FastAPI** server running at `http://127.0.0.1:8000`.
 
-## Usage
+## 📂 Project Structure
 
-- Navigate to the Home page to learn more about the application.
-- Use the Process page to submit data for processing. Fill out the form and view the results after submission.
-
-## Contributing
-
-Contributions are welcome! Please open an issue or submit a pull request for any improvements or bug fixes.
-
-## License
-
-This project is licensed under the MIT License. See the LICENSE file for details.
+```text
+nirman/
+├── public/                 # Static assets and manifest
+├── src/
+│   ├── components/
+│   │   ├── Layout.js       # Main layout wrapper
+│   │   ├── ProcessForm.js  # Input form for Text/Image
+│   │   └── ProcessResults.js # Display for generated 3D models
+│   ├── pages/
+│   │   ├── Home.js         # Landing page
+│   │   └── Process.js      # Main generation interface
+│   ├── services/
+│   │   └── api.js          # Axios configuration and API endpoints
+│   ├── styles/             # Global and component-specific CSS
+│   ├── utils/              # Helper functions
+│   ├── App.js              # Main Router setup
+│   └── index.js            # Entry point
+└── package.json            # Dependencies and scripts
